@@ -1,5 +1,50 @@
 [
  {
+  "id": 146,
+  "type": "patent",
+  "scope": "domestic",
+  "status": "granted",
+  "title": "인공 신경망을 활용한 메모리 고장 수리 장치 및 방법",
+  "inventors": [
+   "강성호",
+   "정민호"
+  ],
+  "number": "10-3052819",
+  "date": "2026.11.19",
+  "year": 2026,
+  "note": ""
+ },
+ {
+  "id": 145,
+  "type": "patent",
+  "scope": "domestic",
+  "status": "granted",
+  "title": "고대역폭 메모리의 오류 수정 시스템 및 방법",
+  "inventors": [
+   "강성호",
+   "신승호"
+  ],
+  "number": "10-3047903",
+  "date": "2026.11.09",
+  "year": 2026,
+  "note": ""
+ },
+ {
+  "id": 144,
+  "type": "patent",
+  "scope": "domestic",
+  "status": "granted",
+  "title": "고대역폭 메모리 병렬 테스트 회로 및 고대역폭 메모리 병렬 테스트 방법",
+  "inventors": [
+   "강성호",
+   "김병수"
+  ],
+  "number": "10-3045203",
+  "date": "2026.11.03",
+  "year": 2026,
+  "note": ""
+ },
+ {
   "id": 143,
   "type": "patent",
   "scope": "domestic",

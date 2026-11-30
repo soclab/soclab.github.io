@@ -1,5 +1,21 @@
 [
  {
+  "id": 205,
+  "type": "patent",
+  "scope": "domestic",
+  "status": "filed",
+  "title": "메모리 테스트 패턴 생성 방법 및 장치",
+  "inventors": [
+   "강성호",
+   "원두연"
+  ],
+  "date": "2026.11.23",
+  "year": 2026,
+  "number": "10-2026-0228573",
+  "country": "대한민국",
+  "note": ""
+ },
+ {
   "id": 204,
   "type": "patent",
   "scope": "domestic",
