@@ -7024,5 +7024,39 @@
   "auto_generated": true,
   "source_key": "patent:domestic:146:granted",
   "id": 1280
+ },
+ {
+  "board": "research",
+  "category": "publication",
+  "date": "2026-12-17",
+  "title": "2026 IEEE TVLSI Acceptance - Laesang Jung, etc.",
+  "body": "The following paper has been accepted in the IEEE Transactions on Very Large Scale Integration Systems in December 2026.\nCongratulations to the authors.\n\nTitle: DROP: Dominance Relationship Optimization for Power-Aware Test Pattern Generation\nAuthors: Laesang Jung, Jaehyun Kim, Hanseong Cho, and Sungho Kang",
+  "body_html": "The following paper has been accepted in the IEEE Transactions on Very Large Scale Integration Systems in December 2026.\nCongratulations to the authors.\n\nTitle: DROP: Dominance Relationship Optimization for Power-Aware Test Pattern Generation\nAuthors: Laesang Jung, Jaehyun Kim, Hanseong Cho, and Sungho Kang",
+  "images": [],
+  "views": 0,
+  "pinned": false,
+  "paper_title": "DROP: Dominance Relationship Optimization for Power-Aware Test Pattern Generation",
+  "authors": "Laesang Jung, Jaehyun Kim, Hanseong Cho, and Sungho Kang",
+  "attachments": [],
+  "auto_generated": true,
+  "source_key": "publication:243:acceptance",
+  "id": 1281
+ },
+ {
+  "board": "research",
+  "category": "publication",
+  "date": "2026-12-17",
+  "title": "2026 IEEE TVLSI Acceptance - Nuri Son, etc.",
+  "body": "The following paper has been accepted in the IEEE Transactions on Very Large Scale Integration Systems in December 2026.\nCongratulations to the authors.\n\nTitle: A Cross-Tier ECC Scheme for Correcting an SWL Error Concurrent With an Additional Error in HBM\nAuthors: Nuri Son, Sooryeong Lee, Seung Ho Shin, Eugene Jeong, and Sungho Kang",
+  "body_html": "The following paper has been accepted in the IEEE Transactions on Very Large Scale Integration Systems in December 2026.\nCongratulations to the authors.\n\nTitle: A Cross-Tier ECC Scheme for Correcting an SWL Error Concurrent With an Additional Error in HBM\nAuthors: Nuri Son, Sooryeong Lee, Seung Ho Shin, Eugene Jeong, and Sungho Kang",
+  "images": [],
+  "views": 0,
+  "pinned": false,
+  "paper_title": "A Cross-Tier ECC Scheme for Correcting an SWL Error Concurrent With an Additional Error in HBM",
+  "authors": "Nuri Son, Sooryeong Lee, Seung Ho Shin, Eugene Jeong, and Sungho Kang",
+  "attachments": [],
+  "auto_generated": true,
+  "source_key": "publication:244:acceptance",
+  "id": 1282
  }
 ]
