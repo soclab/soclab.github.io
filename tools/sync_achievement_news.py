@@ -125,15 +125,19 @@ def read_json_at_revision(revision: str, relative_path: str) -> list[dict[str, A
         check=False,
         capture_output=True,
         text=True,
-        encoding="utf-8",
+        encoding="utf-8-sig",
     )
     if result.returncode != 0:
-        return []
+        raise ValueError(f"Cannot read {revision}:{relative_path}: {result.stderr.strip()}")
 
     data = json.loads(result.stdout)
     if not isinstance(data, list):
         raise TypeError(f"{relative_path} at {revision} must contain a JSON array")
     return data
+
+
+class DuplicateAchievementId(ValueError):
+    pass
 
 
 def records_by_id(records: Iterable[dict[str, Any]]) -> dict[str, dict[str, Any]]:
@@ -143,7 +147,7 @@ def records_by_id(records: Iterable[dict[str, Any]]) -> dict[str, dict[str, Any]
         if not record_id:
             raise ValueError("Every achievement record must have an id")
         if record_id in indexed:
-            raise ValueError(f"Duplicate achievement id: {record_id}")
+            raise DuplicateAchievementId(f"Duplicate achievement id: {record_id}")
         indexed[record_id] = record
     return indexed
 
@@ -538,18 +542,44 @@ def update_generated_item(existing: dict[str, Any], desired: dict[str, Any]) -> 
 
 
 def changed_sources(root: Path, before: str) -> dict[str, SourceChange]:
-    changes: dict[str, SourceChange] = {}
+    current = {}
     for source in SOURCE_FILES:
-        current_data = read_json(root / source)
-        if not isinstance(current_data, list):
+        data = read_json(root / source)
+        if not isinstance(data, list):
             raise TypeError(f"{source} must contain a JSON array")
-        previous_data = read_json_at_revision(before, source)
-        changes[source] = SourceChange(
-            source=source,
-            previous=records_by_id(previous_data),
-            current=records_by_id(current_data),
-        )
-    return changes
+        try:
+            current[source] = records_by_id(data)
+        except DuplicateAchievementId as exc:
+            raise DuplicateAchievementId(f"{source} (current): {exc}") from exc
+
+    # A failed sync writes no news for any source. Replay all three from
+    # the same valid snapshot, including patents added during the failure.
+    revision = before
+    while True:
+        previous = {}
+        try:
+            for source in SOURCE_FILES:
+                previous[source] = records_by_id(read_json_at_revision(revision, source))
+            break
+        except DuplicateAchievementId as exc:
+            print(f"[경고] {revision}:{source} — {exc}", file=sys.stderr)
+            parent = subprocess.run(
+                ["git", "rev-parse", "--verify", "--quiet", f"{revision}^1"],
+                capture_output=True, text=True,
+            )
+            if parent.returncode or not parent.stdout.strip():
+                raise ValueError(
+                    f"No valid comparison revision found before {before}. "
+                    "Check the repository history and fetch depth."
+                ) from exc
+            revision = parent.stdout.strip()
+
+    if revision != before:
+        print(f"[복구] 중복 ID가 없는 비교 커밋: {revision}")
+    return {
+        source: SourceChange(source, previous[source], current[source])
+        for source in SOURCE_FILES
+    }
 
 
 def main() -> int:
