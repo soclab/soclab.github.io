@@ -1,5 +1,48 @@
 [
   {
+    "id": 243,
+    "type": "international-journal",
+    "status": "accepted",
+    "year": 2026,
+    "month": null,
+    "title": "A Cross-Tier ECC Scheme for Correcting an SWL Error Concurrent With an Additional Error in HBM",
+    "authors": [
+      "Nuri Son",
+      "Sooryeong Lee",
+      "Seung Ho Shin",
+      "Eugene Jeong",
+      "Sungho Kang"
+    ],
+    "journal": "IEEE Transactions on Very Large Scale Integration Systems",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "date": "",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "id": 243,
+    "type": "international-journal",
+    "status": "accepted",
+    "year": 2026,
+    "month": null,
+    "title": "DROP: Dominance Relationship Optimization for Power-Aware Test Pattern Generation",
+    "authors": [
+      "Laesang Jung",
+      "Jaehyun Kim",
+      "Hanseong Cho",
+      "Sungho Kang"
+    ],
+    "journal": "IEEE Transactions on Very Large Scale Integration Systems",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "date": "",
+    "doi": "",
+    "url": ""
+  },
+  {
     "id": 242,
     "type": "international-journal",
     "status": "accepted",
