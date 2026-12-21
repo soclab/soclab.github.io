@@ -1,5 +1,27 @@
 [
   {
+    "id": 245,
+    "type": "international-journal",
+    "status": "accepted",
+    "year": 2026,
+    "month": null,
+    "title": "REACT: Reconfigurable Area-Efficient Crosstalk Test Pattern Generator for At-Speed Chiplet Interconnect Testing",
+    "authors": [
+      "Sooryeong Lee",
+      "Dayoung Kim",
+      "Seungtae Kim",
+      "Sung Kyu Lim",
+      "Sungho Kang"
+    ],
+    "journal": "IEEE Transactions on Circuits and Systems I: Regular Papers",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "date": "",
+    "doi": "",
+    "url": ""
+  },
+  {
     "id": 244,
     "type": "international-journal",
     "status": "accepted",
