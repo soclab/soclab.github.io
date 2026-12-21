@@ -7058,5 +7058,22 @@
   "auto_generated": true,
   "source_key": "publication:244:acceptance",
   "id": 1282
+ },
+ {
+  "board": "research",
+  "category": "publication",
+  "date": "2026-12-21",
+  "title": "2026 IEEE TCASI Acceptance - Sooryeong Lee, etc.",
+  "body": "The following paper has been accepted in the IEEE Transactions on Circuits and Systems I: Regular Papers in December 2026.\nCongratulations to the authors.\n\nTitle: REACT: Reconfigurable Area-Efficient Crosstalk Test Pattern Generator for At-Speed Chiplet Interconnect Testing\nAuthors: Sooryeong Lee, Dayoung Kim, Seungtae Kim, Sung Kyu Lim, and Sungho Kang",
+  "body_html": "The following paper has been accepted in the IEEE Transactions on Circuits and Systems I: Regular Papers in December 2026.\nCongratulations to the authors.\n\nTitle: REACT: Reconfigurable Area-Efficient Crosstalk Test Pattern Generator for At-Speed Chiplet Interconnect Testing\nAuthors: Sooryeong Lee, Dayoung Kim, Seungtae Kim, Sung Kyu Lim, and Sungho Kang",
+  "images": [],
+  "views": 0,
+  "pinned": false,
+  "paper_title": "REACT: Reconfigurable Area-Efficient Crosstalk Test Pattern Generator for At-Speed Chiplet Interconnect Testing",
+  "authors": "Sooryeong Lee, Dayoung Kim, Seungtae Kim, Sung Kyu Lim, and Sungho Kang",
+  "attachments": [],
+  "auto_generated": true,
+  "source_key": "publication:245:acceptance",
+  "id": 1283
  }
 ]
